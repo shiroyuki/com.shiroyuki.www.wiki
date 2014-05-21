@@ -1,0 +1,1 @@
+© Juti Noppornpitak. Written and submitted for PyCon JP 2014.
