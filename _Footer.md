@@ -1,1 +1,1 @@
-© Juti Noppornpitak. Written and submitted for PyCon JP 2014.
+© Juti Noppornpitak. The articles with **PyCon JP 2014** is written and submitted for PyCon JP 2014.
