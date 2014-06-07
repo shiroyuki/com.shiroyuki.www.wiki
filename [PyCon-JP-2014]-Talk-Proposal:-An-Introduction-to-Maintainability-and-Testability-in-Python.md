@@ -18,7 +18,7 @@ Beginner
 
 (What will attendees get out of your talk? When they leave the room, what will they know that they didn't know before?)
 
-This task will explain the common mistakes in software design, how people write Python code in the wrong way and why PEP8 and other modern design patterns are so important.
+This talk will explain the common mistakes in software design, how people write Python code in the wrong way and why PEP8 and other modern design patterns are so important.
 
 ## Detailed Abstract
 
