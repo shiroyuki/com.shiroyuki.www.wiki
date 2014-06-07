@@ -18,7 +18,7 @@ Intermediate
 
 (What will attendees get out of your talk? When they leave the room, what will they know that they didn't know before?)
 
-This task will explore an alternative in the development of WebSocket applications with the combination of Facebook's Tornado Framework and RabbitMQ.
+This audiences will get to know an alternative in the development of WebSocket applications with the combination of Facebook's Tornado Framework and RabbitMQ.
 
 ## Detailed Abstract
 
