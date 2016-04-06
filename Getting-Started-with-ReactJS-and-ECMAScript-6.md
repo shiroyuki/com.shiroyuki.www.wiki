@@ -94,14 +94,14 @@ ReactDOM.render(<Main />, document.getElementById('container'));
 
 Note that this example uses the extension `.jsx` for all **ECMAScript 6** scripts.
 
-#### Step 2: Create the main UI
+#### Step 3: Create the main UI
 
 The entry point will be at `./static/jsx/ui/Main.jsx`.
 
 ```jsx
 import React from 'react';
 
-export default class FileDropForm extends React.Component {
+export default class Main extends React.Component {
     render () {
         return <p>Sample</p>;
     }
