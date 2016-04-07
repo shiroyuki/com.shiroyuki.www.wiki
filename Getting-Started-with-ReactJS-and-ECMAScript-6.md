@@ -18,6 +18,7 @@ npm install \
 	webpack \
 	react \
 	react-dom \
+	eventemitter3 \
 	jquery
 ```
 
@@ -119,3 +120,48 @@ node_modules/webpack/bin/webpack.js --progress --watch
 ```
 
 where `--watch` will recompile when there are changes to watched files.
+
+## Remember these...
+
+* When you pass caller's instance method to the depended object, make sure you bind the reference of that method to the caller object. For example,
+
+```jsx
+import React from 'react';
+
+class Person extends React.Component {
+    render() {
+        return (
+            <div className="person" data-house="{this.props.house()}">
+                {this.props.name}
+            </div>
+        );
+    }
+}
+
+class House extends React.Component {
+    constructor(name) {
+        super();
+        this._name = name;
+    }
+    name() {
+        return this._name; // NOTE without "bind(this)", this "this" will refer to a Person object.
+    }
+    render() {
+        return (<Person house={this.name.bind(this)} name="Lamza"/>);
+    }
+}
+```
+
+* Use jQuery
+
+```jsx
+var $ = require('jquery');
+```
+
+## More Readings
+
+* [Babel 6](https://babeljs.io/blog/2015/10/29/6.0.0
+* [ECMAScript 6 Features](https://github.com/lukehoban/es6features)
+* [React and Babel 6](https://babeljs.io/blog/2015/06/07/react-on-es6-plus)
+* [React Reusable Components](https://facebook.github.io/react/docs/reusable-components.html)
+* [EventEmitter](https://github.com/primus/eventemitter3)
