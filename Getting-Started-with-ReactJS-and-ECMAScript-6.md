@@ -10,6 +10,7 @@ First of all, we need to install Node.js packages.
 
 ```
 npm install \
+	node-sass \
 	babel-cli \
 	babel-preset-react \
 	babel-preset-es2015 \
@@ -19,6 +20,9 @@ npm install \
 	react \
 	react-dom \
 	eventemitter3 \
+	moment \
+	underscore \
+	marked \
 	jquery
 ```
 
